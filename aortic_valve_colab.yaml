@@ -1,0 +1,10 @@
+# aortic_valve_colab.yaml
+
+path: C:/Users/lb632/Desktop/TEAM_9109_Project/datasets
+train: train  # 改成這樣
+val: test     # 改成這樣
+test: test    # 改成這樣
+
+# 類別數量與名稱
+nc: 1
+names: ['Aortic Valve']
